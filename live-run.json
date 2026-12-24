@@ -1,0 +1,205 @@
+{
+  "job": "job_6f067ba1bc154164",
+  "generated_at": "2026-12-24T10:33:42+00:00",
+  "source_api": "https://grants.listingrail.com/api/grants",
+  "row_count": 308,
+  "source_total_reported": 308,
+  "snapshot_is_complete_docket": true,
+  "files": {
+    "grantpulse-us-federal-grant-opportunities-sample.csv": {
+      "bytes": 116609,
+      "sha256": "57227c0be57f609410ba2d60bc859553b0efdccda32e3f58ae0ef3b68e8279ab"
+    },
+    "grantpulse-us-federal-grant-opportunities-sample.jsonl": {
+      "bytes": 237574,
+      "sha256": "d494454527aec5c17c6cacde627044b13b0a3458a892355e27a0c956dd4ccf05"
+    }
+  },
+  "sample_spot_checks_vs_grants_gov": [
+    {
+      "opportunity_id": "361169",
+      "sample_opportunity_number": "USDA-NIFA-AFRI-011596",
+      "grants_gov_opportunity_number": "USDA-NIFA-AFRI-011596",
+      "sample_title": "Agriculture and Food Research Initiative Competitive Grants Program Education and Workforce Development",
+      "grants_gov_title": "Agriculture and Food Research Initiative Competitive Grants Program Education and Workforce Development",
+      "sample_award_ceiling_usd": null,
+      "grants_gov_award_ceiling": "650000",
+      "number_and_title_match": true
+    },
+    {
+      "opportunity_id": "357112",
+      "sample_opportunity_number": "PAR-25-203",
+      "grants_gov_opportunity_number": "PAR-25-203",
+      "sample_title": "Focused Technology Research and Development (R01 Clinical Trial Not Allowed)",
+      "grants_gov_title": "Focused Technology Research and Development (R01 Clinical Trial Not Allowed)",
+      "sample_award_ceiling_usd": null,
+      "grants_gov_award_ceiling": "none",
+      "number_and_title_match": true
+    },
+    {
+      "opportunity_id": "58617",
+      "sample_opportunity_number": "VA-GRANTS-112508-002",
+      "grants_gov_opportunity_number": "VA-GRANTS-112508-002",
+      "sample_title": "State Veterans Home Construction Grant Program",
+      "grants_gov_title": "State Veterans Home Construction Grant Program",
+      "sample_award_ceiling_usd": null,
+      "grants_gov_award_ceiling": "275000000",
+      "number_and_title_match": true
+    }
+  ],
+  "public_mirror": "https://github.com/benthepythondev00/grantpulse-federal-grants-sample",
+  "public_mirror_raw_verified": true,
+  "datarade_application_status": "not submitted (requires registered company, company-domain email, VAT or tax ID, signup; brief bars signup)",
+  "probes": [
+    {
+      "url": "https://grants.listingrail.com/health",
+      "status": 200,
+      "bytes": 185
+    },
+    {
+      "url": "https://grants.listingrail.com/api/stats",
+      "status": 200,
+      "bytes": 7945
+    },
+    {
+      "url": "https://grants.listingrail.com/api/grants?limit=2",
+      "status": 200,
+      "bytes": 2103
+    },
+    {
+      "url": "https://grants.listingrail.com/api/grants/export.csv?limit=3",
+      "status": 200,
+      "bytes": 1081
+    },
+    {
+      "url": "https://grants.listingrail.com/api/grants/export.json",
+      "status": 200,
+      "bytes": 40185
+    },
+    {
+      "url": "https://grants.listingrail.com/mcp/",
+      "status": 200,
+      "bytes": 29379
+    },
+    {
+      "url": "https://grants.listingrail.com/openapi.json",
+      "status": 200,
+      "bytes": 20238
+    },
+    {
+      "url": "https://grants.listingrail.com/federal-grant-alerts-api",
+      "status": 200,
+      "bytes": 28862
+    },
+    {
+      "url": "https://grants.listingrail.com/llms.txt",
+      "status": 200,
+      "bytes": 4310
+    },
+    {
+      "url": "https://grants.listingrail.com/apis.json",
+      "status": 200,
+      "bytes": 2397
+    },
+    {
+      "url": "https://grants.listingrail.com/robots.txt",
+      "status": 200,
+      "bytes": 271
+    },
+    {
+      "url": "https://grants.listingrail.com/terms",
+      "status": 200,
+      "bytes": 5869
+    },
+    {
+      "url": "https://grants.listingrail.com/privacy",
+      "status": 200,
+      "bytes": 5814
+    },
+    {
+      "url": "https://grants.listingrail.com/support",
+      "status": 200,
+      "bytes": 5614
+    },
+    {
+      "url": "https://providers.datarade.ai/apply",
+      "status": 200,
+      "bytes": 292589
+    },
+    {
+      "url": "https://provider-help.datarade.ai/how-to-apply-to-become-a-data-provider-on-datarade",
+      "status": 200,
+      "bytes": 109116
+    },
+    {
+      "url": "https://provider-help.datarade.ai/samples-explained",
+      "status": 200,
+      "bytes": 110865
+    },
+    {
+      "url": "https://provider-help.datarade.ai/data-compliance",
+      "status": 200,
+      "bytes": 105736
+    },
+    {
+      "url": "https://www.instrumentl.com/pricing",
+      "status": 200,
+      "bytes": 297243
+    },
+    {
+      "url": "https://www.highergov.com/pricing/",
+      "status": 200,
+      "bytes": 68244
+    },
+    {
+      "url": "https://opengrants.io/how-opengrants-pricing-works/",
+      "status": 200,
+      "bytes": 34611
+    },
+    {
+      "url": "https://shouldiuse.io/r/instrumentl",
+      "status": 200,
+      "bytes": 82407
+    },
+    {
+      "url": "https://shouldiuse.io/r/highergov",
+      "status": 200,
+      "bytes": 91424
+    },
+    {
+      "url": "https://shouldiuse.io/r/opengrants",
+      "status": 200,
+      "bytes": 85789
+    },
+    {
+      "url": "https://shouldiuse.io/r/grantstation",
+      "status": 200,
+      "bytes": 83906
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/grantpulse-us-federal-grant-opportunities-sample.csv",
+      "status": 200,
+      "bytes": 116609
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/grantpulse-us-federal-grant-opportunities-sample.jsonl",
+      "status": 200,
+      "bytes": 237574
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/metadata-card.json",
+      "status": 200,
+      "bytes": 13918
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/schema.json",
+      "status": 200,
+      "bytes": 4703
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/README.md",
+      "status": 200,
+      "bytes": 7108
+    }
+  ]
+}

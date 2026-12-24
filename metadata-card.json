@@ -134,7 +134,7 @@
       "jsonl_url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/grantpulse-us-federal-grant-opportunities-sample.jsonl",
       "metadata_card_url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/metadata-card.json",
       "schema_url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/schema.json",
-      "verified_at": "2026-12-24T10:21:09+00:00 (see docs/submission-kit/datarade.md for HTTP checks)"
+      "verified_at": "2026-12-24T10:33:42+00:00 (HTTP 200 checked; see live-run.json)"
     }
   },
   "live_feed": {
