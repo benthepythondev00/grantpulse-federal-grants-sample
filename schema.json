@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/schema.json",
+  "title": "GrantPulse US Federal Grant Opportunity Sample Record",
+  "description": "One record from the GrantPulse open US federal grant opportunity sample. Values are copied from the live GrantPulse API at https://grants.listingrail.com/api/grants, which normalizes Grants.gov public grant opportunities. category_name and eligibility_tags are GrantPulse normalized labels; all other opportunity fields are Grants.gov source fields. Empty strings and null values are preserved where Grants.gov omits a value.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "opportunity_id",
+    "opportunity_number",
+    "title",
+    "agency_code",
+    "agency_name",
+    "top_agency_code",
+    "category_name",
+    "eligibility_tags",
+    "award_ceiling_usd",
+    "award_floor_usd",
+    "estimated_funding_usd",
+    "cost_sharing",
+    "open_date",
+    "close_date",
+    "opportunity_status",
+    "cfda_numbers",
+    "official_url",
+    "source_updated_at"
+  ],
+  "properties": {
+    "opportunity_id": {
+      "type": "string",
+      "pattern": "^[0-9]+$",
+      "description": "Grants.gov opportunity ID (the numeric id used in the official Grants.gov detail URL)."
+    },
+    "opportunity_number": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Grants.gov opportunity number (funding opportunity number)."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Opportunity title as published by Grants.gov."
+    },
+    "agency_code": {
+      "type": "string",
+      "description": "Grants.gov agency code for the administering office or agency."
+    },
+    "agency_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Administering federal agency or office name as published by Grants.gov."
+    },
+    "top_agency_code": {
+      "type": "string",
+      "description": "Top-level federal agency code derived from the prefix of agency_code (for example HHS, NSF, DOD, USDA)."
+    },
+    "category_name": {
+      "type": "string",
+      "description": "GrantPulse normalized category label, mapped from the Grants.gov funding activity category or inferred from the title and agency code when Grants.gov supplies no category."
+    },
+    "eligibility_tags": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "GrantPulse normalized applicant eligibility tags mapped from Grants.gov applicant type codes (nonprofit-501c3, higher-ed, state-local-gov, small-business-sbir, healthcare, tribal, or broad defaults when Grants.gov omits applicant types)."
+    },
+    "award_ceiling_usd": {
+      "type": ["number", "null"],
+      "description": "Award ceiling in USD as published by Grants.gov; null when Grants.gov does not publish one."
+    },
+    "award_floor_usd": {
+      "type": ["number", "null"],
+      "description": "Award floor in USD as published by Grants.gov; null when Grants.gov does not publish one."
+    },
+    "estimated_funding_usd": {
+      "type": ["number", "null"],
+      "description": "Estimated program funding in USD as published by Grants.gov; null when Grants.gov does not publish one."
+    },
+    "cost_sharing": {
+      "type": "boolean",
+      "description": "Whether Grants.gov marks cost sharing as required (true) or not (false)."
+    },
+    "open_date": {
+      "type": "string",
+      "pattern": "^$|^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "Opportunity open or posting date in YYYY-MM-DD format, or empty string when Grants.gov omits it."
+    },
+    "close_date": {
+      "type": "string",
+      "pattern": "^$|^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "Application close date in YYYY-MM-DD format, or empty string when Grants.gov omits it or the opportunity is rolling."
+    },
+    "opportunity_status": {
+      "type": "string",
+      "description": "Grants.gov opportunity status at snapshot time (for example posted)."
+    },
+    "cfda_numbers": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "CFDA / Assistance Listing numbers attached to the opportunity by Grants.gov."
+    },
+    "official_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://www\\.grants\\.gov/search-results-detail/[0-9]+$",
+      "description": "Official Grants.gov detail page URL for the opportunity."
+    },
+    "source_updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Timestamp of the GrantPulse ingest run that last updated this opportunity record."
+    }
+  }
+}

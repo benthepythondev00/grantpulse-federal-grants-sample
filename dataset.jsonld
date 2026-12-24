@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "GrantPulse US Federal Grant Opportunities Sample (308 Open Grants.gov Grants)",
+  "description": "Real 308-row snapshot of open US federal grant opportunities from the Grants.gov public API, normalized by GrantPulse with opportunity number, title, agency, category, eligibility tags, award ceiling and floor, estimated funding, cost sharing, open and close dates, CFDA numbers and the official Grants.gov detail URL. No personal data.",
+  "url": "https://github.com/benthepythondev00/grantpulse-federal-grants-sample",
+  "sameAs": "https://grants.listingrail.com/",
+  "dateModified": "2026-12-24",
+  "datePublished": "2026-12-24",
+  "creator": {
+    "@type": "Organization",
+    "name": "GrantPulse",
+    "url": "https://grants.listingrail.com/",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Listingrail",
+      "url": "https://listingrail.com/"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GrantPulse",
+    "url": "https://grants.listingrail.com/"
+  },
+  "license": "https://grants.listingrail.com/terms",
+  "isAccessibleForFree": true,
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "United States of America"
+  },
+  "temporalCoverage": "2026-12-24",
+  "keywords": [
+    "US federal grants",
+    "Grants.gov",
+    "grant opportunities",
+    "nonprofit grants",
+    "federal funding",
+    "grant deadlines",
+    "CFDA",
+    "public sector data"
+  ],
+  "measurementTechnique": "Daily synchronization of open Grants.gov grant opportunities through the GrantPulse public API and normalization of agency, category, eligibility, award and deadline fields.",
+  "variableMeasured": [
+    "opportunity_id",
+    "opportunity_number",
+    "title",
+    "agency_code",
+    "agency_name",
+    "top_agency_code",
+    "category_name",
+    "eligibility_tags",
+    "award_ceiling_usd",
+    "award_floor_usd",
+    "estimated_funding_usd",
+    "cost_sharing",
+    "open_date",
+    "close_date",
+    "opportunity_status",
+    "cfda_numbers",
+    "official_url",
+    "source_updated_at"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "GrantPulse US Federal Grant Opportunities Sample CSV (308 rows)",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/grantpulse-us-federal-grant-opportunities-sample.csv",
+      "contentSize": "116609"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "GrantPulse US Federal Grant Opportunities Sample JSONL (308 rows)",
+      "encodingFormat": "application/x-ndjson",
+      "contentUrl": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/grantpulse-us-federal-grant-opportunities-sample.jsonl",
+      "contentSize": "237574"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "GrantPulse US Federal Grant Opportunities live API",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://grants.listingrail.com/api/grants"
+    }
+  ],
+  "citation": "GrantPulse US Federal Grant Opportunities Sample, 2026-12-24, https://grants.listingrail.com/",
+  "isBasedOn": "https://api.grants.gov/v1/api/search2"
+}

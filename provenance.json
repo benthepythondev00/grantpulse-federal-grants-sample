@@ -1,0 +1,99 @@
+{
+  "dataset": "GrantPulse US Federal Grant Opportunities Sample",
+  "generated_at": "2026-12-24T10:21:09+00:00",
+  "source_api": "https://grants.listingrail.com/api/grants",
+  "upstream_source": "Grants.gov public REST API (search2 + fetchOpportunity)",
+  "row_count": 308,
+  "source_total_reported": 308,
+  "snapshot_is_complete_docket": true,
+  "columns": [
+    "opportunity_id",
+    "opportunity_number",
+    "title",
+    "agency_code",
+    "agency_name",
+    "top_agency_code",
+    "category_name",
+    "eligibility_tags",
+    "award_ceiling_usd",
+    "award_floor_usd",
+    "estimated_funding_usd",
+    "cost_sharing",
+    "open_date",
+    "close_date",
+    "opportunity_status",
+    "cfda_numbers",
+    "official_url",
+    "source_updated_at"
+  ],
+  "field_coverage": {
+    "official_url": "308 of 308 rows (100.0%)",
+    "close_date": "271 of 308 rows (88.0%)",
+    "award_ceiling_usd": "85 of 308 rows (27.6%)",
+    "award_floor_usd": "20 of 308 rows (6.5%)",
+    "estimated_funding_usd": "44 of 308 rows (14.3%)",
+    "eligibility_tags": "308 of 308 rows (100.0%)"
+  },
+  "unique_agencies": 36,
+  "unique_categories": 8,
+  "top_agencies": [
+    [
+      "HHS",
+      239
+    ],
+    [
+      "DOD",
+      22
+    ],
+    [
+      "DOS",
+      11
+    ],
+    [
+      "DOC",
+      10
+    ],
+    [
+      "NSF",
+      10
+    ],
+    [
+      "DOE",
+      5
+    ],
+    [
+      "DOI",
+      3
+    ],
+    [
+      "NASA",
+      3
+    ],
+    [
+      "DOT",
+      2
+    ],
+    [
+      "USDA",
+      1
+    ]
+  ],
+  "excluded_live_api_fields": [
+    "agency_historical_median",
+    "synopsis",
+    "days_until_close",
+    "closing_soon"
+  ],
+  "excluded_reason": "agency_historical_median is a heuristic agency benchmark baseline, not a measured award; synopsis can be templated when Grants.gov supplies none; days_until_close and closing_soon are relative to the generation date and would go stale in a static sample.",
+  "personal_data": false,
+  "files": {
+    "grantpulse-us-federal-grant-opportunities-sample.csv": {
+      "bytes": 116609,
+      "sha256": "57227c0be57f609410ba2d60bc859553b0efdccda32e3f58ae0ef3b68e8279ab"
+    },
+    "grantpulse-us-federal-grant-opportunities-sample.jsonl": {
+      "bytes": 237574,
+      "sha256": "d494454527aec5c17c6cacde627044b13b0a3458a892355e27a0c956dd4ccf05"
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "metadata_card_version": "1.0",
+  "generated_at": "2026-12-24T10:21:09+00:00",
+  "destination": "Datarade (https://datarade.ai/)",
+  "provider": {
+    "brand": "GrantPulse",
+    "company_brand": "Listingrail",
+    "product": "GrantPulse US Federal Grant Opportunities Feed",
+    "website": "https://grants.listingrail.com",
+    "company_website": "https://listingrail.com",
+    "support_url": "https://grants.listingrail.com/support",
+    "privacy_policy_url": "https://grants.listingrail.com/privacy",
+    "terms_of_use_url": "https://grants.listingrail.com/terms",
+    "company_terms_url": "https://listingrail.com/terms",
+    "company_privacy_policy_url": "https://listingrail.com/privacy",
+    "public_operator_terms": "Listingrail terms name Ben Jonas Goedeke, Architect Venedikt Popov 4, 9006 Varna, Bulgaria as operator of Listingrail.",
+    "datarade_provider_application": "Not submitted. Datarade requires a legally registered company with a company-domain business email and VAT or tax ID before provider approval; the job brief bars signup, so Ben must complete the provider application."
+  },
+  "listing": {
+    "listing_type": ["Data feed", "API", "Flat file"],
+    "title": "US Federal Grant Opportunities Data | 308 Open Grants.gov Grants with Deadlines & Eligibility",
+    "short_description": "Open US federal grant opportunities from Grants.gov with deadlines, eligibility tags, award ceilings and official NOFO links. 308-row sample; API from $79/mo.",
+    "in_depth_description": "GrantPulse publishes open US federal grant opportunities from the Grants.gov public API as one normalized dataset for grant discovery, nonprofit fundraising research, university research offices and public-sector market intelligence.\n\nEach row carries the Grants.gov opportunity ID and number, title, agency code and name, top-level agency, GrantPulse category and eligibility tags, award ceiling, award floor, estimated funding, cost-sharing flag, open and close dates, opportunity status, CFDA numbers, the official Grants.gov detail URL and the last source update timestamp. The 308-row public sample is the full open Grants.gov docket captured on 2026-12-24, with 308 unique opportunity IDs, 36 agencies and 8 categories.\n\nThe live feed refreshes daily. REST search returns up to 200 rows per call without a key, CSV and JSON exports return 25 rows without a key and up to 5,000 rows with a Solo or Team API key, and the remote MCP server exposes five read-only tools. Solo is $79/month or $790/year; Team (5 seats) is $149/month or $1,490/year. The paid feed adds GrantPulse agency award benchmark fields and saved-search email and webhook alerts.\n\nBuilt for grant writers, nonprofits, universities, research offices, consultancies and data teams. No personal data. Official source: Grants.gov public federal grant opportunity API.",
+    "primary_category": "Public Sector Data",
+    "secondary_categories": ["B2G Data", "Procurement Data", "Reference Data", "Economic Data"],
+    "optimal_company_sizes": ["Small Business", "Medium-sized Business", "Enterprise"],
+    "use_cases": ["Market Intelligence", "Lead Generation", "Procurement Intelligence", "Revenue Forecasting", "Fundraising"],
+    "geographic_coverage": ["United States of America"],
+    "temporal_coverage": "Open federal grant opportunities as of 2026-12-24; live feed refreshes daily. The sample is a static 2026-12-24 snapshot; rolling deadlines and distant dates remain as published by Grants.gov.",
+    "data_volume": {
+      "sample_rows": 308,
+      "live_open_grants_at_snapshot": 308,
+      "unique_agencies": 36,
+      "categories": 8,
+      "closing_soon_30d_at_snapshot": 18,
+      "total_listed_ceiling_usd_at_snapshot": 966237999
+    },
+    "data_quality": {
+      "source_fields": "Opportunity fields are copied from the live GrantPulse API, which normalizes the Grants.gov public API. No synthetic rows or values were added.",
+      "normalized_labels": "category_name and eligibility_tags are GrantPulse normalized labels derived from Grants.gov funding activity categories and applicant type codes; rows without source applicant types receive documented broad defaults.",
+      "blank_policy": "Award and date fields remain empty where Grants.gov or the GrantPulse ingest supplies no value.",
+      "coverage": {
+        "official_url": "308 of 308 rows (100.0%)",
+        "close_date": "271 of 308 rows (88.0%)",
+        "award_ceiling_usd": "85 of 308 rows (27.6%)",
+        "award_floor_usd": "20 of 308 rows (6.5%)",
+        "estimated_funding_usd": "44 of 308 rows (14.3%)",
+        "eligibility_tags": "308 of 308 rows (100.0%)"
+      },
+      "unique_opportunity_ids": "308 of 308 (0 duplicates)",
+      "personal_data": false,
+      "excluded_fields_note": "agency_historical_median is a heuristic agency benchmark baseline, not a measured award; synopsis can be templated when Grants.gov supplies none; days_until_close and closing_soon are relative to the generation date and would go stale in a static sample."
+    },
+    "data_attributes": [
+      {"name": "opportunity_id", "json_type": "string", "csv_format": "plain", "nullable": false, "description": "Grants.gov opportunity ID."},
+      {"name": "opportunity_number", "json_type": "string", "csv_format": "plain", "nullable": false, "description": "Grants.gov opportunity number."},
+      {"name": "title", "json_type": "string", "csv_format": "plain", "nullable": false, "description": "Opportunity title as published by Grants.gov."},
+      {"name": "agency_code", "json_type": "string", "csv_format": "plain", "nullable": false, "description": "Grants.gov agency code."},
+      {"name": "agency_name", "json_type": "string", "csv_format": "plain", "nullable": false, "description": "Administering federal agency or office name."},
+      {"name": "top_agency_code", "json_type": "string", "csv_format": "plain", "nullable": false, "description": "Top-level federal agency code derived from agency_code."},
+      {"name": "category_name", "json_type": "string", "csv_format": "plain", "nullable": false, "description": "GrantPulse normalized category label."},
+      {"name": "eligibility_tags", "json_type": "array<string>", "csv_format": "semicolon-separated", "nullable": false, "description": "GrantPulse normalized applicant eligibility tags."},
+      {"name": "award_ceiling_usd", "json_type": "number|null", "csv_format": "decimal USD; empty if null", "nullable": true, "description": "Award ceiling in USD as published by Grants.gov."},
+      {"name": "award_floor_usd", "json_type": "number|null", "csv_format": "decimal USD; empty if null", "nullable": true, "description": "Award floor in USD as published by Grants.gov."},
+      {"name": "estimated_funding_usd", "json_type": "number|null", "csv_format": "decimal USD; empty if null", "nullable": true, "description": "Estimated program funding in USD as published by Grants.gov."},
+      {"name": "cost_sharing", "json_type": "boolean", "csv_format": "true or false", "nullable": false, "description": "Whether Grants.gov marks cost sharing as required."},
+      {"name": "open_date", "json_type": "string", "csv_format": "YYYY-MM-DD or empty", "nullable": true, "description": "Opportunity open or posting date."},
+      {"name": "close_date", "json_type": "string", "csv_format": "YYYY-MM-DD or empty", "nullable": true, "description": "Application close date."},
+      {"name": "opportunity_status", "json_type": "string", "csv_format": "plain", "nullable": false, "description": "Grants.gov opportunity status at snapshot time."},
+      {"name": "cfda_numbers", "json_type": "array<string>", "csv_format": "semicolon-separated", "nullable": true, "description": "CFDA / Assistance Listing numbers."},
+      {"name": "official_url", "json_type": "string", "csv_format": "URL", "nullable": false, "description": "Official Grants.gov detail page URL."},
+      {"name": "source_updated_at", "json_type": "string", "csv_format": "ISO 8601 timestamp", "nullable": false, "description": "Timestamp of the GrantPulse ingest run that last updated the record."}
+    ],
+    "delivery_methods": ["REST API", "MCP server", "CSV download", "JSONL"],
+    "formats": ["CSV", "JSON", "JSONL"],
+    "update_frequency": "Daily for the live feed; static snapshot for this sample",
+    "source": {
+      "name": "Grants.gov public federal grant opportunities API",
+      "upstream_url": "https://www.grants.gov/",
+      "api_url": "https://api.grants.gov/v1/api/search2",
+      "normalization": "GrantPulse daily ingest (search2 + fetchOpportunity)",
+      "agency_benchmark_context": "USAspending.gov public spending data is used for agency benchmark context in the live product; this sample excludes estimated benchmark values.",
+      "official_source_note": "Official source: Grants.gov public federal grant opportunity API (api.grants.gov).",
+      "attribution_notice": "This product uses the Grants.gov API but is not endorsed or certified by the U.S. Department of Health and Human Services.",
+      "affiliation_disclaimer": "GrantPulse is not affiliated with Grants.gov, the U.S. Department of Health and Human Services or USAspending.gov."
+    },
+    "pricing": {
+      "currency": "USD",
+      "free_tier": "GET /api/grants keyless up to 200 rows per call; CSV and JSON export 25 rows keyless; MCP tools up to 10 rows per call keyless",
+      "plans": [
+        {"name": "Solo", "monthly": "$79/month", "annual_prepaid": "$790/year (save $158)"},
+        {"name": "Team (5 seats)", "monthly": "$149/month", "annual_prepaid": "$1,490/year (save $298)"}
+      ],
+      "supported_models": ["Monthly subscription", "Annual prepaid subscription", "API key plans with free public tier"],
+      "unsupported_models": ["One-off purchase", "Usage-based per-record pricing"],
+      "pricing_url": "https://grants.listingrail.com/#pricing",
+      "datarade_plan_note": "Listed on the Datarade Commission-only plan ($0/year + 30% commission); buyers contact the provider through Datarade."
+    },
+    "intended_use_cases": [
+      "Grant discovery and deadline tracking for nonprofits and grant writers",
+      "Prospect research and grant pipeline building for consultancies and research offices",
+      "Public funding market intelligence and benchmarking",
+      "Nonprofit fundraising research and cause funding research"
+    ],
+    "forbidden_use_cases": [
+      "Re-identification of individuals",
+      "Discriminatory practices",
+      "Surveillance",
+      "Military operations",
+      "Re-sale of the data as a standalone product to third parties",
+      "Fraud",
+      "Illegal use",
+      "Sales to sanctioned countries",
+      "Platform policy violations"
+    ],
+    "license_terms": "Public US federal grant opportunity data compiled by GrantPulse from the Grants.gov public API. Product terms of use: https://grants.listingrail.com/terms. Upstream Grants.gov API terms require the attribution notice above and prohibit implying endorsement."
+  },
+  "sample": {
+    "snapshot_date": "2026-12-24",
+    "row_count": 308,
+    "csv_file": "grantpulse-us-federal-grant-opportunities-sample.csv",
+    "jsonl_file": "grantpulse-us-federal-grant-opportunities-sample.jsonl",
+    "csv_bytes": 116609,
+    "jsonl_bytes": 237574,
+    "csv_sha256": "57227c0be57f609410ba2d60bc859553b0efdccda32e3f58ae0ef3b68e8279ab",
+    "jsonl_sha256": "d494454527aec5c17c6cacde627044b13b0a3458a892355e27a0c956dd4ccf05",
+    "preview_rows_limit": 10,
+    "contains_personal_data": false,
+    "datarade_upload_fit": "CSV is 116,609 bytes under the 10 MB CSV limit; JSONL is 237,574 bytes under the 1 MB JSON limit; header has 18 unique names with no empty cells; first 10 rows are the earliest close dates at snapshot time.",
+    "public_mirror": {
+      "repo_url": "https://github.com/benthepythondev00/grantpulse-federal-grants-sample",
+      "readme_url": "https://github.com/benthepythondev00/grantpulse-federal-grants-sample/blob/main/README.md",
+      "csv_url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/grantpulse-us-federal-grant-opportunities-sample.csv",
+      "jsonl_url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/grantpulse-us-federal-grant-opportunities-sample.jsonl",
+      "metadata_card_url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/metadata-card.json",
+      "schema_url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-federal-grants-sample/main/schema.json",
+      "verified_at": "2026-12-24T10:21:09+00:00 (see docs/submission-kit/datarade.md for HTTP checks)"
+    }
+  },
+  "live_feed": {
+    "api_url": "https://grants.listingrail.com/api/grants",
+    "export_csv_url": "https://grants.listingrail.com/api/grants/export.csv",
+    "export_json_url": "https://grants.listingrail.com/api/grants/export.json",
+    "docs_url": "https://grants.listingrail.com/federal-grant-alerts-api",
+    "openapi_url": "https://grants.listingrail.com/openapi.json",
+    "mcp_url": "https://grants.listingrail.com/mcp/",
+    "llms_txt_url": "https://grants.listingrail.com/llms.txt",
+    "pricing_url": "https://grants.listingrail.com/#pricing",
+    "free_tier": "Keyless GET /api/grants up to 200 rows per call; keyless CSV and JSON export capped at 25 rows; five keyless MCP tools up to 10 rows per call",
+    "paid_tier": "Solo $79/month or $790/year; Team $149/month or $1,490/year; paid exports up to 5,000 rows"
+  },
+  "provenance": {
+    "generated_at": "2026-12-24T10:21:09+00:00",
+    "source_api": "https://grants.listingrail.com/api/grants",
+    "upstream_source": "Grants.gov public REST API (search2 + fetchOpportunity)",
+    "row_count": 308,
+    "source_total_reported": 308,
+    "snapshot_is_complete_docket": true,
+    "excluded_live_api_fields": ["agency_historical_median", "synopsis", "days_until_close", "closing_soon"]
+  }
+}
